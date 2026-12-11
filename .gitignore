@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Airflow generated files
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.db-shm
+airflow/airflow.db-wal
+airflow/airflow.cfg
+airflow/simple_auth_manager_passwords.json.generated
+
+# General logs
+logs/
+*.log
+
+# Environment variables and secrets
+.env
